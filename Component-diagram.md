@@ -1,4 +1,4 @@
-![Untitled_Diagram.drawio](uploads/2cdb24b221e173fae7aced5b27e9b093/Untitled_Diagram.drawio.png)  
+![](https://ibb.co/0tp3LLz)
 
 The server is running on an ubuntu based server. For the server installation walkthrough go to [THIS](Serveri-seadistamine) page: (------). Gitlab CI/CD (continuous integration) is used for automatic build and deploy processes when the main branches of front- or backend projects are updated. Gitlab runner, nginx, npm and docker must be installed on the server to make this possible. 
 
